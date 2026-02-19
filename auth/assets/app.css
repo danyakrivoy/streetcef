@@ -1,0 +1,189 @@
+/*  developed by cef studio  */
+/*  developed by cef studio  */
+/*  developed by cef studio  */
+/*  developed by cef studio  */
+/*  developed by cef studio  */
+/*  developed by cef studio  */
+/*  developed by cef studio  */
+/*  developed by cef studio  */
+body {
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    align-items: center;
+    justify-content: center;
+	background: transparent;
+}
+[v-cloak] {
+    display: none;
+}
+.interface {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0;
+    align-items: center;
+    justify-content: center;
+}
+.login {
+    background: url("../assets/background-login.png") no-repeat center center;
+    background-size: 100% 100%;
+}
+.register {
+    background: url("../assets/background-register.png") no-repeat center center;
+    background-size: 100% 100%;
+}
+
+.info {
+    position: absolute;
+    width: 170vh;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+.center {
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    height: 3vh;
+    font-family: Montserrat;
+    font-size: 3.1553398058252426vh;
+    font-weight: 800; 
+    letter-spacing: 0.11165048543689321vh;
+    text-align: center;
+    color: white;
+}
+.input-container {
+    position: relative;
+    display: inline-block;
+}
+
+input {
+    width: 27.54854368932039vh;
+    height: 5.825242718446602vh;
+    border-radius: 0.8495145631067961vh;
+    padding: 0 8vh 0 5vh;
+    margin-bottom: 1.2700242718446602vh;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 1.8203883495145632vh;
+    text-align: left;
+    color: #6D6D70;
+    outline: none;
+    border: none;
+}
+
+.eye {
+    position: absolute;
+    right: 1.5vh;
+    top: 42%;
+    transform: translateY(-50%);
+    width: 2.3646844660194173vh;
+    cursor: pointer;
+}
+.eye_two {
+    top: 35.5%;
+}
+.language {
+    position: absolute;
+    right: 5vh;
+    top: 1.1vh;
+    transform: translateY(-50%);
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 1.8203883495145632vh;
+    text-align: left;
+    color: #6D6D70;
+}
+
+.language.mail {
+    right: 1.5vh;
+}
+
+.input_reg {
+    margin-bottom: 2.721480582524272vh;
+}
+input[name="password"] {
+	background: url(../assets/key.svg) 1.8vh no-repeat, #E9E9E9;
+    background-size: 2.1vh;
+}
+input[name="mail"] {
+	background: url(../assets/mail-letter.svg) 1.8vh no-repeat, #E9E9E9;
+    background-size: 2.1vh;
+}
+input::placeholder {
+    color: #6D6D70;
+}
+.button-container {
+    position: relative;
+    display: inline-block;
+}
+.button {
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #EC2C1D 0%, #F37A35 100%);
+    border-radius: 0.8495145631067961vh;
+    margin: 0.9346480582524271vh 0;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+}
+.button p {
+    font-family: Montserrat;
+    font-size: 1.8203883495145632vh;
+    font-weight: 500;
+    color: white;
+    margin: 0;
+}
+.arrow {
+    position: absolute;
+    right: 1.5vh;
+    top: 26%;
+    transform: translateY(-50%);
+    width: 1.366504854368932vh;
+    cursor: pointer;
+}
+.arrow_two {
+    position: absolute;
+    right: 1.5vh;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1.366504854368932vh;
+    cursor: pointer;
+}
+.recovery {
+    background: transparent;
+    border: 0.27275485436893204vh white solid;
+    box-sizing: border-box;
+    font-family: Montserrat;
+    font-size: 1.802245145631068vh;
+    font-weight: 600;
+    color: white;
+}
+
+@keyframes hide {
+    0% {
+        opacity: 1
+    }
+    100% {
+        opacity: 0
+    }
+}
+@keyframes show {
+    0% {
+        opacity: 0
+    }
+    100% {
+        opacity: 1
+    }
+}

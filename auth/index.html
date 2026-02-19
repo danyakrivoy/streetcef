@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="assets/app.css">
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <div id="login" class="interface login" v-if="isInterface === 'login'" v-cloak>
+            <img class="info" src="assets/info.png" />
+            <div class="center">
+                <p class="header">АВТОРИЗАЦИЯ</p>
+                <div class="input-container">
+                    <input 
+                        id="password"
+                        type="password"
+                        name="password"
+                        maxlength="16"
+                        v-model="password"
+                        :placeholder="placeholder_password"
+                        onfocus="setInterval(updateInputLanguage('password'), 100)"
+                        onblur="clearInterval()"
+                    >
+                    <p class="language">{{language_password}}</p>
+                    <img class="eye" :src="passwordEye" @click="setPasswordVisibility('password')" />
+                </div>
+                <div class="button-container">
+                    <div class="button" @click="emitEvent(isInterface)">
+                        <p>Войти</p>
+                        <img class="arrow" src="assets/arrow-thin-right.svg">
+                    </div>
+                    <div class="button recovery">Забыли пароль?</div>
+                </div>
+            </div>
+        </div>
+        <div id="register" class="interface register" v-if="isInterface === 'register'" v-cloak>
+            <img class="info" src="assets/info.png" />
+            <div class="center">
+                <p class="header">РЕГИСТРАЦИЯ</p>
+                <div class="input-container">
+                    <input 
+                        id="password" 
+                        class="input_reg"
+                        type="password"
+                        name="password"
+                        maxlength="16"
+                        v-model="password"
+                        :placeholder="placeholder_password"
+                        onfocus="setInterval(updateInputLanguage('password'), 100)"
+                        onblur="clearInterval()"
+                    >
+                    <p v-if="password" class="language language_two">{{language_password}}</p>
+                    <img class="eye eye_two" :src="passwordEye" @click="setPasswordVisibility('password')" />
+                </div>
+                <div class="input-container">
+                    <input 
+                        id="password2"
+                        class="input_reg"
+                        type="password"
+                        name="password"
+                        maxlength="16"
+                        v-model="password2"
+                        :placeholder="placeholder_password2"
+                        onfocus="setInterval(updateInputLanguage('password2'), 100)"
+                        onblur="clearInterval()"
+                    >
+                    <p v-if="password2" class="language language_two">{{language_password2}}</p>
+                    <img class="eye eye_two" :src="passwordEye2" @click="setPasswordVisibility('password2')" />
+                </div>
+                <div class="input-container">
+                    <input 
+                        id="mail"
+                        class="input_reg"
+                        type="text"
+                        name="mail"
+                        maxlength="32"
+                        v-model="mail"
+                        :placeholder="placeholder_mail"
+                        style="margin-bottom: 2.3586165048543686vh"
+                        onfocus="setInterval(updateInputLanguage('mail'), 100)"
+                        onblur="clearInterval()"
+                    >
+                    <p v-if="mail" class="language language_three mail">{{language_mail}}</p>
+                </div>
+                <div class="button-container">
+                    <div class="button" @click="emitEvent(isInterface)" style="margin: 0;">
+                        <p>Зарегистрироваться</p>
+                        <img class="arrow_two" src="assets/arrow-thin-right.svg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/app.js"></script>
+</body>
+</html>
